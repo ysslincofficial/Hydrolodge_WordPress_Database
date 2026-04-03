@@ -5,6 +5,11 @@ WP Setup Instructions:
 * In order to run, need to have WP files locally in: xampp/htdocs
 * Then open XAMPP and run Apache and MySQL Server
 * Make a DB in phpMyAdmin titled ‘wordpress’
+    * **IMPORTANT**: to have the articles load, import the 'database.sql' file from the /database folder
+    * if this still isnt working be sure to the table 'wp_options' has the attributes:
+        * 'siteurl' 
+        * 'home' 
+    * are set to 'localhost/wordpress' 
 * Then go to ‘localhost/wordpress’
 * The first time it may ask you to set up the database. Enter the following info:
     * Database Name: wordpress
